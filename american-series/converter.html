@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Конвертер валют из американских сериалов">
+<title>Конвертер валют | American Series</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="logo" href="index.html">AMERICAN<span> SERIES</span></a>
+<nav><a class="" href="index.html">Главная</a><a class="" href="catalog.html">Каталог</a><a class="active" href="converter.html">Конвертер</a><a class="" href="contact.html">Контакты</a></nav>
+</div>
+</header>
+<section class="hero">
+<div class="wrap">
+<div class="eyebrow">Сериалы</div>
+<h1>Конвертер валют</h1>
+<p>Переводите деньги и предметы из любимых сериалов друг в друга: монеты Вестероса, награды «Офиса», кофе из «Друзей». Курсы берутся из файла currencies.json.</p>
+</div>
+</section>
+
+<main class="wrap">
+<div class="content">
+<div class="converter">
+<div class="field"><label for="amount">Количество</label>
+<input id="amount" type="number" min="0" step="any" value="1"></div>
+<div class="field"><label for="from">Из</label><select id="from"></select></div>
+<button type="button" id="swap" aria-label="Поменять местами">⇄</button>
+<div class="field"><label for="to">В</label><select id="to"></select></div>
+<div class="conv-result" id="result" role="status">Загрузка…</div>
+</div>
+
+<h2>Курсы валют</h2>
+<table class="rt">
+<thead><tr><th>Валюта</th><th>Сериал</th><th class="r">Стоит долларов США</th></tr></thead>
+<tbody id="rates"></tbody>
+</table>
+<p class="note">Курсы придуманы для учебного проекта: за основу взят доллар США.</p>
+</div>
+</main>
+<script src="converter.js"></script>
+<footer>
+<div class="wrap foot">
+<span>© 2026 American Series · Учебный проект</span>
+<span>Сайт о шедеврах американского телевидения</span>
+</div>
+</footer>
+</body>
+</html>

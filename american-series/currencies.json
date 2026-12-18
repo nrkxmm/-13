@@ -1,0 +1,106 @@
+{
+  "theme": "Американские сериалы",
+  "base": "USD",
+  "currencies": [
+    {
+      "id": 1,
+      "code": "USD",
+      "name": "Доллар США",
+      "symbol": "💵",
+      "rate": 1,
+      "series": "Все сериалы",
+      "page": "index.html",
+      "description": "Базовая валюта сайта"
+    },
+    {
+      "id": 2,
+      "code": "GLD",
+      "name": "Золотой дракон",
+      "symbol": "🐉",
+      "rate": 100,
+      "series": "Игра престолов",
+      "page": "game-of-thrones.html",
+      "description": "Самая крупная монета Вестероса"
+    },
+    {
+      "id": 3,
+      "code": "STG",
+      "name": "Серебряный олень",
+      "symbol": "🦌",
+      "rate": 5,
+      "series": "Игра престолов",
+      "page": "game-of-thrones.html",
+      "description": "Серебряная монета Вестероса"
+    },
+    {
+      "id": 4,
+      "code": "CPS",
+      "name": "Медная звезда",
+      "symbol": "⭐",
+      "rate": 0.1,
+      "series": "Игра престолов",
+      "page": "game-of-thrones.html",
+      "description": "Самая мелкая монета Вестероса"
+    },
+    {
+      "id": 5,
+      "code": "DND",
+      "name": "Дандер-премия",
+      "symbol": "🏆",
+      "rate": 25,
+      "series": "Офис",
+      "page": "the-office.html",
+      "description": "Награда сотрудникам Dunder Mifflin"
+    },
+    {
+      "id": 6,
+      "code": "EGG",
+      "name": "Вафля Эгго",
+      "symbol": "🧇",
+      "rate": 2,
+      "series": "Очень странные дела",
+      "page": "stranger-things.html",
+      "description": "Любимая еда Одиннадцать"
+    },
+    {
+      "id": 7,
+      "code": "CAF",
+      "name": "Кофе в Central Perk",
+      "symbol": "☕",
+      "rate": 4,
+      "series": "Друзья",
+      "page": "friends.html",
+      "description": "Чашка кофе в любимом кафе героев"
+    },
+    {
+      "id": 8,
+      "code": "VIK",
+      "name": "Таблетка Хауса",
+      "symbol": "💊",
+      "rate": 10,
+      "series": "Доктор Хаус",
+      "page": "house.html",
+      "description": "Любимая таблетка доктора"
+    },
+    {
+      "id": 9,
+      "code": "SOL",
+      "name": "Консультация Сола",
+      "symbol": "⚖️",
+      "rate": 300,
+      "series": "Лучше звоните Солу",
+      "page": "better-call-saul.html",
+      "description": "Час работы адвоката Гудмана"
+    },
+    {
+      "id": 10,
+      "code": "TEA",
+      "name": "Чай Джейна",
+      "symbol": "🍵",
+      "rate": 3,
+      "series": "Менталист",
+      "page": "mentalist.html",
+      "description": "Чашка чая Патрика Джейна"
+    }
+  ]
+}
